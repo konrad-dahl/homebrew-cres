@@ -1,8 +1,8 @@
 class Cres < Formula
   desc "Session picker for Claude Code that leaves headless agent runs out"
   homepage "https://github.com/konrad-dahl/cres"
-  url "https://github.com/konrad-dahl/cres/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "9623ca29eff4e3118825442856f0dcb323bbe2df2f694cccb7dfc8623883480d"
+  url "https://github.com/konrad-dahl/cres/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "6b34280db52d5822d6834708bf5f027b49ef6d5bf07c4dbbb12be75d223360cd"
   license "MIT"
 
   depends_on "fzf"
