@@ -1,8 +1,8 @@
 class Cres < Formula
-  desc "Raw-JSONL replacement for the broken Claude Code /resume picker"
+  desc "Session picker for Claude Code that leaves headless agent runs out"
   homepage "https://github.com/konrad-dahl/cres"
-  url "https://github.com/konrad-dahl/cres/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "04466afb8f75dc2bf2085d5f5217de4637ed25e3b76ec20a13bf8c0230b7c8ee"
+  url "https://github.com/konrad-dahl/cres/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "9623ca29eff4e3118825442856f0dcb323bbe2df2f694cccb7dfc8623883480d"
   license "MIT"
 
   depends_on "fzf"
